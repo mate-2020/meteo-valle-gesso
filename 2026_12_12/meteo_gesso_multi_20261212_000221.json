@@ -1,0 +1,281 @@
+{
+  "timestamp": "2026-12-12T00:02:21.186832",
+  "note": "Tutti i valori sono PREVISIONI dei modelli NWP, non osservazioni strumentali.",
+  "stations_source": "ARPA Piemonte - Valle Gesso",
+  "fields_description": {
+    "fcst_temp_now": "Temperatura a 2m prevista dal modello per l'ora corrente (°C)",
+    "fcst_wind_now": "Velocità vento a 10m prevista dal modello per l'ora corrente (km/h)",
+    "fcst_precip_now": "Precipitazione cumulata nell'ora precedente prevista dal modello (mm)",
+    "fcst_temp_max_today": "Temperatura massima odierna prevista dal modello (°C)",
+    "fcst_temp_min_today": "Temperatura minima odierna prevista dal modello (°C)",
+    "fcst_precip_today": "Precipitazione totale odierna prevista dal modello (mm)",
+    "fcst_precip_tomorrow": "Precipitazione totale di domani prevista dal modello (mm)"
+  },
+  "locations": {
+    "Valdieri (Terme)": {
+      "coordinates": {
+        "lat": 44.2047,
+        "lon": 7.2681
+      },
+      "deterministic": {
+        "ECMWF": {
+          "fcst_temp_now": -4.5,
+          "fcst_wind_now": 0.5,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 4.2,
+          "fcst_temp_min_today": -9.1,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": 0.0
+        },
+        "ICON-D2": {
+          "fcst_temp_now": 3.4,
+          "fcst_wind_now": 1.8,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 5.3,
+          "fcst_temp_min_today": -0.4,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        },
+        "AROME": {
+          "fcst_temp_now": 3.3,
+          "fcst_wind_now": 9.8,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 7.3,
+          "fcst_temp_min_today": 1.5,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        }
+      },
+      "spread": {
+        "temp_spread": {
+          "mean": 5.6,
+          "spread": 3.1,
+          "min": 4.2,
+          "max": 7.3,
+          "count": 3
+        },
+        "precip_spread": {
+          "mean": 0.0,
+          "spread": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "count": 3
+        },
+        "confidence": "MEDIA",
+        "marker": "[ ~ ]"
+      }
+    },
+    "Diga La Piastra": {
+      "coordinates": {
+        "lat": 44.225,
+        "lon": 7.3894
+      },
+      "deterministic": {
+        "ECMWF": {
+          "fcst_temp_now": 2.4,
+          "fcst_wind_now": 0.4,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 6.8,
+          "fcst_temp_min_today": -4.7,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": 0.0
+        },
+        "ICON-D2": {
+          "fcst_temp_now": 4.7,
+          "fcst_wind_now": 8.4,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 7.7,
+          "fcst_temp_min_today": 0.6,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        },
+        "AROME": {
+          "fcst_temp_now": 4.8,
+          "fcst_wind_now": 8.5,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 7.0,
+          "fcst_temp_min_today": 2.3,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        }
+      },
+      "spread": {
+        "temp_spread": {
+          "mean": 7.2,
+          "spread": 0.9,
+          "min": 6.8,
+          "max": 7.7,
+          "count": 3
+        },
+        "precip_spread": {
+          "mean": 0.0,
+          "spread": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "count": 3
+        },
+        "confidence": "ALTA",
+        "marker": "[ + ]"
+      }
+    },
+    "Diga del Chiotas": {
+      "coordinates": {
+        "lat": 44.16,
+        "lon": 7.3329
+      },
+      "deterministic": {
+        "ECMWF": {
+          "fcst_temp_now": -8.6,
+          "fcst_wind_now": 0.5,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 0.1,
+          "fcst_temp_min_today": -13.2,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": 0.0
+        },
+        "ICON-D2": {
+          "fcst_temp_now": 0.3,
+          "fcst_wind_now": 2.9,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 2.0,
+          "fcst_temp_min_today": -3.6,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        },
+        "AROME": {
+          "fcst_temp_now": -7.3,
+          "fcst_wind_now": 5.1,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": -1.0,
+          "fcst_temp_min_today": -8.7,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        }
+      },
+      "spread": {
+        "temp_spread": {
+          "mean": 0.4,
+          "spread": 3.0,
+          "min": -1.0,
+          "max": 2.0,
+          "count": 3
+        },
+        "precip_spread": {
+          "mean": 0.0,
+          "spread": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "count": 3
+        },
+        "confidence": "MEDIA",
+        "marker": "[ ~ ]"
+      }
+    },
+    "Andonno Gesso": {
+      "coordinates": {
+        "lat": 44.2888,
+        "lon": 7.4366
+      },
+      "deterministic": {
+        "ECMWF": {
+          "fcst_temp_now": 3.2,
+          "fcst_wind_now": 0.4,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 7.5,
+          "fcst_temp_min_today": -3.9,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": 0.0
+        },
+        "ICON-D2": {
+          "fcst_temp_now": 4.1,
+          "fcst_wind_now": 6.5,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 8.3,
+          "fcst_temp_min_today": 0.4,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        },
+        "AROME": {
+          "fcst_temp_now": 2.9,
+          "fcst_wind_now": 4.3,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 7.3,
+          "fcst_temp_min_today": 0.9,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        }
+      },
+      "spread": {
+        "temp_spread": {
+          "mean": 7.7,
+          "spread": 1.0,
+          "min": 7.3,
+          "max": 8.3,
+          "count": 3
+        },
+        "precip_spread": {
+          "mean": 0.0,
+          "spread": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "count": 3
+        },
+        "confidence": "ALTA",
+        "marker": "[ + ]"
+      }
+    },
+    "Palanfrè": {
+      "coordinates": {
+        "lat": 44.1901,
+        "lon": 7.4886
+      },
+      "deterministic": {
+        "ECMWF": {
+          "fcst_temp_now": -2.7,
+          "fcst_wind_now": 0.4,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 1.6,
+          "fcst_temp_min_today": -9.8,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": 0.0
+        },
+        "ICON-D2": {
+          "fcst_temp_now": 1.4,
+          "fcst_wind_now": 7.7,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 3.7,
+          "fcst_temp_min_today": -2.7,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        },
+        "AROME": {
+          "fcst_temp_now": -4.6,
+          "fcst_wind_now": 3.1,
+          "fcst_precip_now": 0.0,
+          "fcst_temp_max_today": 2.4,
+          "fcst_temp_min_today": -6.6,
+          "fcst_precip_today": 0.0,
+          "fcst_precip_tomorrow": null
+        }
+      },
+      "spread": {
+        "temp_spread": {
+          "mean": 2.6,
+          "spread": 2.1,
+          "min": 1.6,
+          "max": 3.7,
+          "count": 3
+        },
+        "precip_spread": {
+          "mean": 0.0,
+          "spread": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "count": 3
+        },
+        "confidence": "ALTA",
+        "marker": "[ + ]"
+      }
+    }
+  }
+}
